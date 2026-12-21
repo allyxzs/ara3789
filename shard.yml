@@ -1,0 +1,10 @@
+name: ara3789
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Ancient Calendars Routine Coach — plans a gentle time routine for ancient calendar cycles: sessions, milestones, review time and a 4-week goal (ARA 3789, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3789:
+    main: src/main.cr
